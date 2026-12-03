@@ -1,7 +1,7 @@
 # Three.js reconstruction from prompt images
 
-Each prompt image receives several differently focused drafts through the competition witness. The renders are
-compared with the image and the best drafts are refined round by round into one module within the per-prompt limits.
+Differently focused first drafts come through the competition witness and are rendered against the prompt image; the
+best are refined with a photo-matching checklist, keeping long thin objects at the photo's angle, within the budget.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
